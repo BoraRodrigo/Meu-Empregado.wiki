@@ -27,11 +27,13 @@ DIAGRAMA CASO DE USO:
 DER:
 ![](https://github.com/BoraRodrigo/Meu-Empregado/blob/master/Meu%20Empregado/doc/DERPI4.png)
 
+DIAGRAMA DE CLASES:
+![Clases](https://github.com/BoraRodrigo/Meu-Empregado/blob/master/Meu%20Empregado/doc/Digrama%20De%20classes.jpg)
+
+
 TELA SELECIONAR DEMISSÃO:
 ![selecionar](https://github.com/BoraRodrigo/Meu-Empregado/blob/master/Meu%20Empregado/doc/Selecionar%20demetir.jpg)
 
-DIAGRAMA DE CLASES:
-![Clases](https://github.com/BoraRodrigo/Meu-Empregado/blob/master/Meu%20Empregado/doc/Digrama%20De%20classes.jpg)
 
 TELA PROTOTIPO:
 ![TELA](https://github.com/BoraRodrigo/Meu-Empregado/blob/master/Meu%20Empregado/doc/TelaDemissao.png)
