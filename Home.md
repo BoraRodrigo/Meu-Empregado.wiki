@@ -11,6 +11,9 @@ Sistema registra os dados.
 Caso de uso termina.
 Fluxo Alternativo (1): Não seleção do funcionário. A)	Sistema informa a não seleção do funcionário. Fluxo Alternativo (2): Não seleção do tipo de demissão; A)	Sistema informa a não seleção do tipo de demissão.
 
+DIAGRAMA CASO DE USO:
+![Caso de uso](https://github.com/BoraRodrigo/Meu-Empregado/blob/master/Meu%20Empregado/doc/Diagrama%20de%20Caso%20PI.jpg)
+
 DER:
 ![](https://github.com/BoraRodrigo/Meu-Empregado/blob/master/Meu%20Empregado/doc/DERPI4.png)
 (DER)
