@@ -27,8 +27,14 @@ DIAGRAMA CASO DE USO:
 DER:
 ![](https://github.com/BoraRodrigo/Meu-Empregado/blob/master/Meu%20Empregado/doc/DERPI4.png)
 
+TELA SELECIONAR DEMISSÃO:
+![selecionar](https://github.com/BoraRodrigo/Meu-Empregado/blob/master/Meu%20Empregado/doc/Selecionar%20demetir.jpg)
+
 TELA:
 ![TELA](https://github.com/BoraRodrigo/Meu-Empregado/blob/master/Meu%20Empregado/doc/TelaDemissao.png)
+![WEB](https://github.com/BoraRodrigo/Meu-Empregado/blob/master/Meu%20Empregado/doc/Demetir%20WEB.jpg)
+
+
 
 DIGRAMA SEQUENCIA:
 ![Sequencia](https://github.com/BoraRodrigo/Meu-Empregado/blob/master/Meu%20Empregado/doc/DIAGRAMA%20DE%20SEQUENCIA.png)
