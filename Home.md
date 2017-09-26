@@ -19,3 +19,6 @@ DER:
 
 TELA:
 ![TELA](https://github.com/BoraRodrigo/Meu-Empregado/blob/master/Meu%20Empregado/doc/TelaDemissao.png)
+
+DIGRAMA SEQUENCIA:
+![Sequencia](https://github.com/BoraRodrigo/Meu-Empregado/blob/master/Meu%20Empregado/doc/DIAGRAMA%20DE%20SEQUENCIA.png)
