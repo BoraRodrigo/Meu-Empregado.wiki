@@ -1,4 +1,4 @@
-**1.1	DESCRIÇÃO DOS CASO DE USO **
+1.1	DESCRIÇÃO DOS CASO DE USO 
 1.1.1	CSU-01 Rescindir contrato de trabalho. 
 Descrição: Empregador escolhe tipo de demissão do empregado a ser desligado Ator: Empregador.
 
