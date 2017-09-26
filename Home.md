@@ -14,3 +14,4 @@ Fluxo Alternativo (1): Não seleção do funcionário. A)	Sistema informa a não
 [https://uploaddeimagens.com.br/imagens/derpi4-png](DER)
 [https://uploaddeimagens.com.br/imagens/telademissao-png](Tela)
 [Caso de uso](https://uploaddeimagens.com.br/imagens/diagrama_de_caso_pi-jpg--2)
+https://uploaddeimagens.com.br/imagens/diagrama_de_caso_pi-jpg--2
