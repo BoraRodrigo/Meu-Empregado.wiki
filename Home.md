@@ -30,8 +30,9 @@ DER:
 TELA SELECIONAR DEMISSÃO:
 ![selecionar](https://github.com/BoraRodrigo/Meu-Empregado/blob/master/Meu%20Empregado/doc/Selecionar%20demetir.jpg)
 
-TELA:
+TELA PROTOTIPO:
 ![TELA](https://github.com/BoraRodrigo/Meu-Empregado/blob/master/Meu%20Empregado/doc/TelaDemissao.png)
+TELA WEB:
 ![WEB](https://github.com/BoraRodrigo/Meu-Empregado/blob/master/Meu%20Empregado/doc/Demetir%20WEB.jpg)
 
 
