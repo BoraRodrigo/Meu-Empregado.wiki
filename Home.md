@@ -16,7 +16,6 @@ DIAGRAMA CASO DE USO:
 
 DER:
 ![](https://github.com/BoraRodrigo/Meu-Empregado/blob/master/Meu%20Empregado/doc/DERPI4.png)
-(DER)
-TELA:  [https://uploaddeimagens.com.br/imagens/telademissao-png](Tela)
-[Caso de uso](https://uploaddeimagens.com.br/imagens/diagrama_de_caso_pi-jpg--2)
-CASO DE USO:  https://uploaddeimagens.com.br/imagens/diagrama_de_caso_pi-jpg--2
+
+TELA:
+![TELA](https://github.com/BoraRodrigo/Meu-Empregado/blob/master/Meu%20Empregado/doc/TelaDemissao.png)
